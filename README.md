@@ -11,5 +11,5 @@ Currently investigating using isolation forest, an autoencoder and local outlier
 <b>SED_veiwer.ipynb:</b> Jupyter notebook for plotting a chosen object's SED spectrum
 </div>
 <div style="border: 1px solid #ccc; padding: 10px; border-radius: 5px; background-color: #f9f9f9;">
-<b>Test_Code:</b> Contains some code tested on BluePebble
+<b>Test_Code:</b> Contains some code tested on BluePebble job queue 
 </div>
